@@ -1,59 +1,77 @@
-Hey, I'm Laís! ♡
+<!-- HEADER -->
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Computer%20Science-USP-B9A3F5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Brazil-8B7BC8?style=flat-square" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211638,50:6847A5,100:B99AEF&height=170&section=header&text=Hey,%20I'm%20La%C3%ADs!&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" />
 
-I'm a Computer Science undergraduate at the University of São Paulo (USP).
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=900&color=C7A7F7&center=true&vCenter=true&width=500&lines=Computer+Science+student+%40+USP;Backend+%26+Software+Engineering;Learning%2C+building+%26+breaking+things;Quack+quack!+%F0%9F%A6%86" />
+</a>
+
+<br/>
+
+🦆 **Computer Science @ USP São Carlos** · Brazil
+
+</div>
+
+---
+
+### 💜 a little about me
+
+Hi! I'm Laís, a Computer Science undergraduate at the **University of São Paulo (USP)**.
 
 I'm interested in backend development, software engineering and cloud computing. Most of my experience comes from academic and personal projects, where I've been exploring different technologies and building things along the way.
 
-about me
+When I'm not coding, I'm probably studying something, looking for a new project idea or procrastinating with a little help from my duck. 🦆
 
-🎓 Computer Science @ USP São Carlos
+### 🛠️ things I work with
 
-💻 Interested in Backend Engineering and Software Architecture
+**Languages**
 
-🧩 I enjoy algorithms, problem-solving and building software
-
-🌱 Currently exploring new technologies and improving my skills
-
-technologies
-
-Languages
-
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=java,go,python,js&theme=dark" />
 </p>
 
-Backend & Database
+**Backend & Database**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" />
 </p>
 
-Tools
+**Tools**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
 </p>
 
-github activity
+---
 
-<p align="center">   <img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=B9A3F5&icon_color=9B83E6&text_color=D8D1E8&theme=tokyonight" />   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0D0B18&title_color=B9A3F5&text_color=D8D1E8&theme=tokyonight" /> </p>
+### 📈 my GitHub corner
 
-find me around the web
+<div align="center">
 
-<p align="left">
-  <a href="SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-B9A3F5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/Email-8B7BC8?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=171126&title_color=C9A8FF&icon_color=A98AE8&text_color=E3D9F2&ring_color=B99AEF" />
 
-<p align="right">
-  <sub>thanks for stopping by! ♡</sub>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=171126&title_color=C9A8FF&text_color=E3D9F2" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=171126&color=C9A8FF&line=9B78D1&point=E3D0FF&area=true&hide_border=true&custom_title=Contribution%20Garden" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🦆 duck says: thanks for visiting!
+
+<a href="SEU_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-9B78D1?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:SEU_EMAIL">
+  <img src="https://img.shields.io/badge/Email-9B78D1?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211638,50:6847A5,100:B99AEF&height=100&section=footer" />
+
+</div>
