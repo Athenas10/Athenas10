@@ -10,7 +10,9 @@ I enjoy working on projects that challenge me to think, solve problems and under
 
 ### 💻 Tech stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,go,python,js,react,nodejs,fastapi,postgres,supabase,git,github&theme=dark](https://skillicons.dev/icons?i=java,go,python,js,react,nodejs,fastapi,postgres,supabase,git,github\&theme=dark)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,go,python,js,react,nodejs,fastapi,postgres,supabase,git,github&theme=dark" />
+</p>
 
 ### 📌 A little more about me
 
